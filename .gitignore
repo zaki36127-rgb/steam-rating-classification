@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.dart_tool/
+steam_rating_app/
+*.iml
+analysis_options.yaml
+README_lama.md
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
